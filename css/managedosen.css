@@ -1,0 +1,119 @@
+body {
+    background-color: var(--main-bg-color);
+    color: var(--primary-text-color);
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+h1 {
+    color: var(--primary-text-color);
+    margin-bottom: 20px;
+}
+button {
+    background-color: var(--accent-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+button:hover { transform: scale(1.05); }
+button a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.pagination {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+}
+.pagination a {
+    display: inline-block;
+    margin: 0 4px;
+    padding: 8px 14px;
+    text-decoration: none;
+    border: 1px solid var(--accent-color, blue);
+    border-radius: 5px;
+    color: var(--accent-color, blue);
+    transition: all 0.3s ease;
+    background-color: var(--card-bg-color, white);
+}
+.pagination a:hover {
+    background-color: var(--accent-color, blue);
+    color: white;
+}
+.pagination a.active {
+    background-color: var(--accent-color, blue);
+    color: white;
+    cursor: default;
+    font-weight: bold;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--card-bg-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px var(--card-shadow-color);
+}
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+th {
+    background-color: rgba(0,0,0,0.05);
+    color: var(--primary-text-color);
+}
+img {
+    border-radius: 8px;
+    object-fit: cover;
+}
+td a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+@media screen and (max-width: 641px) {
+    body { padding: 15px; }
+    h1 {
+        font-size: 24px;
+        text-align: center;
+    }
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+        margin-bottom: 15px;
+    }
+    thead,tbody {
+        display: table;
+        width: 100%;
+    }
+    tr { display: table-row; }
+    th,td {
+        display: table-cell;
+        padding: 8px 5px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+    img { max-width: 60px; }
+    td a {
+        font-size: 11px;
+        padding: 4px 6px;
+    }
+    .pagination { margin-top: 15px; }
+    .pagination a {
+        padding: 8px 10px;
+        font-size: 12px;
+        margin: 2px;
+    }
+    .back-link {
+        text-align: center;
+        display: block;
+        margin-top: 15px;
+    }
+}
